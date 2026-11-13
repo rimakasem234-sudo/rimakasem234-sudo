@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Rima+Kasem;Telecommunications+Engineer;IoT+%26+Digital+Twin;Edge-Cloud+AI+%7C+RAG+%7C+IoT+Security+%7C+SDN" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=1E3A8A&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B+I'm+Rima+Kasem;Telecommunications+Engineer;IoT+%26+Digital+Twin;Edge-Cloud+AI+%7C+RAG+%7C+IoT+Security+%7C+SDN" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rima.kasem234@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -37,6 +37,6 @@
   <summary><b>Brand Identity & UI/UX Design Projects</b></summary>
   <br>
   <ul>
-    <li><b>Softech Software LLC:</b> Designed the complete visual brand identity for a software engineering company, crafting a geometric monogram combining code brackets (<code>&lt;&gt;</code>) with the negative space of the letter <b>"S"</b>, along with color palettes, stationery, and real-world corporate signage.</li>
+    <li><b>Softech Software LLC:</b> Designed the complete visual brand identity for a software engineering company, crafting a geometric monogram combining square brackets (<code>[]</code>) with the negative space of the letter <b>"S"</b>, along with color palettes, stationery, and real-world corporate signage.</li>
   </ul>
 </details>
