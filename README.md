@@ -6,6 +6,12 @@
   <a href="https://www.linkedin.com/in/rima-kasem-5a6754287/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://rimakasem234-sudo.github.io/my-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.behance.net/rimakasem" target="_blank">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
+  </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rima.kasem234@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -30,6 +36,10 @@
 | **Edge–Cloud Digital Twin Platform for Smart Parks** | Co-designed a layered edge–cloud Digital Twin architecture for *"I Giganti della Sila"* reserve, featuring environmental sensing, trail recommendation ML pipelines, and real-time telemetry ([IEEE SWC 2026 Paper](https://ieeexplore.ieee.org/document/11764067)). | Eclipse Ditto • Eclipse Mosquitto (MQTT) • Robustel EG5120 • S6000U • Node-RED • InfluxDB • Grafana |
 | **Smart Park RAG AI Assistant** | Built an intelligent retrieval-augmented chatbot to answer visitor inquiries about *"I Giganti della Sila"* reserve, trails, and available activities. | Python • LangChain • Chroma DB • Groq (Llama-3.3) |
 | **Al Ghadir RO Logistics App** | Built a cross-platform mobile system with real-time 30-day subscription tracking, a 4-day visit scheduling algorithm, Waze/Google Maps deep-linking, and one-tap WhatsApp notifications. | Flutter • Dart • Cloud Firestore • Real-time Streams • Maps & WhatsApp APIs |
+| **Digital Markets & Price Discrimination Analysis: Hotels.com in Milan** | Empirical analysis of hotel pricing and price discrimination patterns on Hotels.com in Milan (Digital Economics course project). | Python • Stata |
+| **GPS-Free Localization with RSSI / Wi-Fi CSI** *(Ongoing)* | Developing a room-level indoor localization pipeline using RSSI and Wi-Fi Channel State Information (CSI) with MQTT streaming and machine learning inference. | Python • Mosquitto MQTT • scikit-learn (kNN, Random Forest) |
+| **IoT Security** *(Ongoing)* | Course project examining I2C bus forging and replay attacks alongside hardware-backed defenses on ESP32 microcontrollers. | ESP32 • I2C • IoT Security |
+| **Brain Inpainting** *(Ongoing)* | Deep Learning course project focused on brain image inpainting. | Python • Deep Learning |
 
 <br/>
 
