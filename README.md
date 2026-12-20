@@ -38,8 +38,7 @@
 | **Al Ghadir RO Logistics App** | Built a cross-platform mobile system with real-time 30-day subscription tracking, a 4-day visit scheduling algorithm, Waze/Google Maps deep-linking, and one-tap WhatsApp notifications. | Flutter • Dart • Cloud Firestore • Real-time Streams • Maps & WhatsApp APIs |
 | **Digital Markets & Price Discrimination Analysis: Hotels.com in Milan** | Scraped prices for 130 Milan hotels across 6 EU VPN locations (780 observations) and ran paired t-tests and hotel-clustered OLS regressions (+0.71% Western EU gap, driven mainly by Italy at +1.52%). | Python • NordVPN • Stata 19 SE |
 | **Precision GPS-Free Indoor Localization (RSSI / Wi-Fi CSI)** *(Ongoing)* | Designing an 802.11ac CSI indoor localization architecture and data pipeline over a 40 m² space (0.5 m grid, 35–40 rotational readings/point), using 2.4 GHz Nexmon CSI capture, 5 GHz USB backhaul, and asynchronous sequence-number grouping via MQTT. | ESP32-C5 • Raspberry Pi 4B • Nexmon CSI Extractor • 5 GHz 802.11ac USB Adapter • Mosquitto MQTT • Paho-MQTT • Python |
-| **Smart Cooling System: I2C Bus MITM & Lightweight Defense** *(Ongoing)* | Proposal approved and currently in implementation: evaluating inline I2C bus MITM attacks (Listen, Modify, Replay, Pre-play, Delay/Drop) on a smart rack cooling system using Counter/Nonce + HMAC authentication and a fail-safe cooling policy. | ESP32 • LM75 • RP2040 Pico • HMAC • USB Serial • PulseView • Python |
-| **Brain Inpainting** *(Ongoing)* | Developing a deep learning pipeline for brain image inpainting. | Python • Deep Learning |
+| **Smart Cooling System: I2C Bus MITM & Lightweight Defense** *(Ongoing)* | Evaluating inline I2C bus MITM attacks (Listen, Modify, Replay, Pre-play, Delay/Drop) on a smart rack cooling system using Counter/Nonce + HMAC authentication and a fail-safe cooling policy. | ESP32 • LM75 • RP2040 Pico • HMAC • USB Serial • PulseView • Python |
 
 <br/>
 
